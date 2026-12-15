@@ -1,6 +1,6 @@
 import unittest
 from unittest.mock import patch
-import test_chat35 as base
+import test_chat as base
 from test_mailos import app
 import conversation as chat
 from zoneinfo import ZoneInfo
