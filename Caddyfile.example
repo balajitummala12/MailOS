@@ -1,0 +1,8 @@
+# Template only. Bind the app to loopback. Authenticate users at your edge.
+{$MAILOS_HOST} {
+    encode gzip
+    request_body {
+        max_size 10MB
+    }
+    reverse_proxy 127.0.0.1:8000
+}
